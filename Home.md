@@ -12,6 +12,6 @@
 
 ## Wiki Links:
 
-- [Deliverable]()
+- [Deliverable](https://github.com/Jjes07/EliteSport/wiki/Deliverable)
 - [Coding Style Guide]()
 - [Programming Guidelines]()
