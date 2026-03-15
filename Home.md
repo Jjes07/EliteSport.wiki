@@ -4,13 +4,13 @@
 
 
 
-## Team Members:
+## Team Members
 
 - Juan José Escobar Saldarriaga
 - Juan Manuel Gallo López
 - Samuel Llano Madrigal
 
-## Wiki Links:
+## Wiki Links
 
 - [Deliverable](https://github.com/Jjes07/EliteSport/wiki/Deliverable)
 
