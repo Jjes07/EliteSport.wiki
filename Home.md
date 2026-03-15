@@ -1,12 +1,10 @@
-# Project Name:
+# Project Name: EliteSport
 
-- EliteSport
-
-# Description
+## Description
 
 
 
-# Team Members:
+## Team Members:
 
 - Juan José Escobar Saldarriaga
 - Juan Manuel Gallo López
