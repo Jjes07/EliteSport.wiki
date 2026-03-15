@@ -14,4 +14,4 @@
 
 - [Deliverable](https://github.com/Jjes07/EliteSport/wiki/Deliverable)
 - [Coding Style Guide](https://github.com/Jjes07/EliteSport/wiki/Coding-Style-Guide)
-- [Programming Guidelines]()
+- [Programming Guidelines](https://github.com/Jjes07/EliteSport/wiki/Programming-Guidelines)
