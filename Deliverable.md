@@ -6,7 +6,7 @@
 
 ## 2. Final Verbal Model
 
-<img width="1578" height="905" alt="EliteSportClassDiagram drawio" src="https://github.com/user-attachments/assets/aa3e2e99-ffd9-49a5-96eb-461267151938"/>
+<img width="1578" height="750" alt="EliteSportClassDiagram" src="https://github.com/user-attachments/assets/aa3e2e99-ffd9-49a5-96eb-461267151938"/>
 
 ## 3. Class Diagram
 
