@@ -10,7 +10,7 @@
 
 ## 3. Class Diagram
 
-<img width="1578" height="600" alt="EliteSportClassDiagram" src="https://github.com/user-attachments/assets/aa3e2e99-ffd9-49a5-96eb-461267151938"/>
+<img width="1072" height="623" alt="DiagramaClasesTienda drawio" src="https://github.com/user-attachments/assets/85d27dcb-c688-4991-bde4-f0316bd70157" />
 
 ## 4. Architecture Diagram
 
