@@ -385,7 +385,7 @@ Route::middleware('admin')->group(function () {
 
 ---
 
-## 5️⃣ Form Requests (Validaciones)
+## Form Requests (Validaciones)
 
 La validación va en **Form Requests**, no en controladores.
 
@@ -420,7 +420,7 @@ public function save(SaveProductRequest $request): RedirectResponse {
 ```
 ---
 
-## 6️⃣ Migrations (Base de Datos)
+## 6 Migrations (Base de Datos)
 
 Las migraciones definen la estructura. Hazlas bien.
 
