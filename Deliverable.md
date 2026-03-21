@@ -2,7 +2,7 @@
 
 ## 1. Team Logo
 
-
+<img width="500" height="300" alt="logo" src="https://github.com/user-attachments/assets/c5beed69-86ef-47f0-96c2-22c91df9f252" />
 
 ## 2. Final Verbal Model
 
