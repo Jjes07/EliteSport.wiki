@@ -385,7 +385,7 @@ Route::middleware('admin')->group(function () {
 
 ---
 
-## Form Requests (Validaciones)
+## 5 Form Requests (Validaciones)
 
 La validación va en **Form Requests**, no en controladores.
 
