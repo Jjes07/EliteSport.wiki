@@ -12,12 +12,12 @@
 
 ## Enlaces de la Wiki
 
-- [Entregable](https://github.com/Jjes07/EliteSport/wiki/Deliverable)
+- [Entregable](https://github.com/Jjes07/EliteSport/wiki/Entregable)
 
-- [Guía de estilo de programación](https://github.com/Jjes07/EliteSport/wiki/Coding-Style-Guide)
+- [Guía de estilo de programación](https://github.com/Jjes07/EliteSport/wiki/Guía-de-Estilo-de-Programación)
 
-- [Reglas de programación](https://github.com/Jjes07/EliteSport/wiki/Programming-Guidelines)
+- [Reglas de programación](https://github.com/Jjes07/EliteSport/wiki/Reglas-de-Programación)
 
-- [Funcionalidades interesantes](https://github.com/Jjes07/EliteSport/wiki/Interesting-Features)
+- [Funcionalidades interesantes](https://github.com/Jjes07/EliteSport/wiki/Funcionalidades-Interesantes)
 
-- [Capturas de pantalla](https://github.com/Jjes07/EliteSport/wiki/Screenshots)
+- [Capturas de pantalla](https://github.com/Jjes07/EliteSport/wiki/Capturas-de-Pantalla)
