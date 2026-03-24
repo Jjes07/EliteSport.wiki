@@ -52,9 +52,9 @@ La propuesta de desarrollar una tienda deportiva en línea ofrece varios benefic
 En conclusión, este proyecto busca implementar una solución web funcional para una tienda deportiva, permitiendo integrar procesos de visualización, compra y administración en una sola plataforma, generando beneficios tanto para los clientes como para los administradores del sistema.
 
 
-## 3. Class Diagram
+## 3. Diagrama de Clases
 
 <img width="1072" height="623" alt="EliteSportClassDiagram" src="https://github.com/user-attachments/assets/85d27dcb-c688-4991-bde4-f0316bd70157" />
 
-## 4. Architecture Diagram
+## 4. Diagrama de Arquitectura
 
