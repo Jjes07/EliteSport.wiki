@@ -2,7 +2,9 @@
 
 ## Descripción
 
+El proyecto consiste en el desarrollo de una tienda deportiva en linea, diseñada para permitir la gestión y comercialización de productos relacionados con el deporte, tales como ropa deportiva, calzado, accesorios, implementos de entrenamiento y otros artículos similares.
 
+La finalidad principal del sistema es ofrecer una plataforma web donde los usuarios puedan visualizar los productos disponibles, consultar su información, registrarse, iniciar sesión, agregar productos al carrito de compras y realizar pedidos de manera organizada y sencilla. Además, el sistema contará con funcionalidades administrativas que permitirán gestionar productos, usuarios y el control general de la tienda.
 
 ## Miembros del equipo:
 
