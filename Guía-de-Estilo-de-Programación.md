@@ -64,54 +64,6 @@ Para que Pint corrija automáticamente los archivos:
 
 ---
 
-## Estándares de Código en EliteSport
-
-### 1. **Indentación**
-- Usar **4 espacios** (nunca tabs)
-- Mantener consistencia en anidaciones
-
-### 2. **Longitud de Línea**
-- Máximo **80-120 caracteres** por línea
-- Si una línea es muy larga, dividir en múltiples líneas
-
-### 3. **Espacios en Blanco**
-- Una línea en blanco entre métodos de clase
-- Dos líneas en blanco entre clases
-
-### 4. **Nombres de Variables y Funciones**
-- Usar **camelCase** para variables y métodos
-- Usar **PascalCase** para nombres de clases
-
-### 5. **Llaves y Paréntesis**
-- Llaves de apertura en la misma línea (estilo Allman modificado)
-- Espacios antes de llaves de control (if, for, while, etc.)
-
-**Correcto:**
-```php
-if ($user->isActive()) {
-    // código
-}
-```
-
-**Incorrecto:**
-```php
-if($user->isActive()){
-    // código
-}
-```
-
-### 6. **Separación de Elementos**
-- Comas seguidas de espacio
-- Operadores rodeados de espacios
-
-**Correcto:**
-```php
-$data = ['name' => 'Juan', 'email' => 'juan@mail.com'];
-$result = $a + $b;
-```
-
----
-
 ## Integración en el Flujo de Trabajo
 
 ### Antes de hacer Commit
