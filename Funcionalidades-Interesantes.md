@@ -1,10 +1,12 @@
-## Funcionalidad 1:
+## Funcionalidad 1: Búsqueda por nombre
+Permite realizar la búsqueda de productos por su nombre.
+* Archivo: Product.php
+* Linea: 151
 
-
-
-## Funcionalidad 2:
-
-
+## Funcionalidad 2: Búsqueda por categoría
+Permite realizar la búsqueda de productos por categoría, usando un menú desplegable.
+* Archivo: Product.php
+* Linea: 151
 
 ## Funcionalidad 3: Filtrado de Reviews
 
