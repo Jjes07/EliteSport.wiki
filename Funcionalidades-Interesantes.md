@@ -8,6 +8,6 @@
 
 ## Funcionalidad 3: Filtrado de Reviews
 
-Permite filtrar las opiniones de un producto por calificación (estrellas). El usuario puede seleccionar múltiples calificaciones a la vez para ver solo las reviews que coincidan con sus criterios.
+La funcionalidad de filtrado de reseñas permite a los usuarios visualizar únicamente las opiniones de un producto según la calificación que les interese. Por ejemplo, si alguien quiere ver solo las reseñas de 5 estrellas o combinar las de 4 y 5 estrellas, puede seleccionar esas opciones en un panel lateral y el sistema mostrará automáticamente las opiniones que coincidan con su selección. Para esto se implementaron checkboxes que actualizan la URL con los filtros elegidos, y el sistema responde mostrando solo las reseñas que cumplen con esos criterios.
 
 ## Funcionalidad 4:
