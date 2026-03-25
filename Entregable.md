@@ -54,7 +54,8 @@ En conclusión, este proyecto busca implementar una solución web funcional para
 
 ## 3. Diagrama de Clases
 
-<img width="1072" height="623" alt="EliteSportClassDiagram" src="https://github.com/user-attachments/assets/85d27dcb-c688-4991-bde4-f0316bd70157" />
+<img width="1071" height="600" alt="DiagramaClasesEliteSport drawio" src="https://github.com/user-attachments/assets/ffcf075e-235d-4d9e-9e98-a061bd070662" />
+
 
 ## 4. Diagrama de Arquitectura
 <img width="1889" height="1152" alt="Diagramaarquitectura drawio" src="https://github.com/user-attachments/assets/fd7bd7ff-9a3f-4daa-96d7-1bab6ffd3065" />
