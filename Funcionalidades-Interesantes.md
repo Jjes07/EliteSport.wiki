@@ -18,7 +18,7 @@ La funcionalidad de filtrado de reseñas permite a los usuarios visualizar únic
 
 ## Funcionalidad 4: Descarga de órdenes en PDF
 
-La funcionalidad de descarga de órdenes en PDF permite a los usuarios obtener una factura digital de una orden específica de forma rápida y sencilla. Por ejemplo, cuando un usuario accede al detalle de una orden, puede hacer clic en un botón de descarga y el sistema generará automáticamente un archivo PDF con toda la información relevante de la compra, como los productos adquiridos, cantidades, precios y datos generales de la orden. Para esto se implementó una ruta protegida por autenticación que recibe el ID de la orden, un método en el controlador que obtiene la información correspondiente y genera el PDF a partir de una vista diseñada específicamente para este propósito, la cual estructura y presenta los datos de manera clara en el documento descargable.  
+Esta funcionalidad permite a los usuarios descargar una factura en PDF de una orden específica. Desde el detalle de la orden, el usuario hace clic en un botón y el sistema genera automáticamente un PDF con los productos, cantidades, precios y datos de la orden. Se implementó una ruta protegida, un método en el controlador que obtiene los datos y una vista que estructura el PDF.  
 * Archivo: Controllers/OrderController.php  
 * Método asociado: `downloadInvoice()`  
-* Línea: (según ubicación en tu archivo) 
+* Línea: (según ubicación en tu archivo)  
