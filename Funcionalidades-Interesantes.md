@@ -1,10 +1,10 @@
 ## Funcionalidad 1: Búsqueda por nombre
-Permite realizar la búsqueda de productos por su nombre.
+La funcionalidad de búsqueda por nombre permite a los usuarios realizar la busqueda  de productos de manera más rápida. Esto es posible solamente digitando el nombre del producto que esta buscando en la barra de texto.
 * Archivo: Product.php
 * Linea: 151
 
 ## Funcionalidad 2: Búsqueda por categoría
-Permite realizar la búsqueda de productos por categoría, usando un menú desplegable.
+La funcionalidad de búsqueda por categoría permite a los usuarios realizar la busqueda de productos de manera más rápida. Esto es posible desplegando un menú de opciones el cual tiene las categorias de los productos, por último el usuario selecciona una opción y realiza la búsqueda.
 * Archivo: Product.php
 * Linea: 151
 
