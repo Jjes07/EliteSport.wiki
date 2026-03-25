@@ -1,14 +1,18 @@
 ## Vista 1: Home
 
-<img width="1093" height="700" alt="image" src="https://github.com/user-attachments/assets/df6d9ee4-0065-443f-955c-72a1877188ad" />
+<img width="1385" height="942" alt="Captura de pantalla 2026-03-24 203619" src="https://github.com/user-attachments/assets/7040f5a0-09a9-4036-9c13-b02b00e9a709" />
+
 
 
 ## Vista 2: Detalles de un Producto
 
-<img width="1094" height="600" alt="Captura de pantalla 2026-03-24 183936" src="https://github.com/user-attachments/assets/f123da51-1047-455f-ba86-5f3ebc6b27e3" />
+<img width="1312" height="565" alt="Captura de pantalla 2026-03-24 203817" src="https://github.com/user-attachments/assets/0de5ae0a-60a6-47df-a00a-270e13815301" />
+
 
 ## Vista 3: Lista de órdenes
 
-<img width="1086" height="600" alt="image" src="https://github.com/user-attachments/assets/9628edf4-0ab7-4530-8556-8a0b5863e1a0" />
+<img width="1339" height="801" alt="Captura de pantalla 2026-03-24 204058" src="https://github.com/user-attachments/assets/d72ca749-6245-4af1-8383-3f7fe247a467" />
+
+
 
 
