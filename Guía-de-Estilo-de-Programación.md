@@ -2,21 +2,29 @@
 
 ## Introducción
 
-En el proyecto **EliteSport**, utilizamos **Laravel Pint** como herramienta oficial de code formatting.
-
----
+En el proyecto **EliteSport**, utilizamos **Laravel Pint** como herramienta oficial de *code formatting*.
 
 ## ¿Qué es Laravel Pint?
 
 Laravel Pint es una herramienta que:
-- **Formatea automáticamente** el código PHP según los estándares de estilo de Laravel
-- **Detecta inconsistencias** en indentación, espacios, saltos de línea, etc.
-- **Se ejecuta en línea de comandos** de manera simple
-- **Es opinionated**: sigue los estándares de PSR-12 adaptados por Laravel
 
----
+- Formatea automáticamente el código PHP según los estándares de estilo de Laravel.
+- Detecta inconsistencias en indentación, espacios, saltos de línea, etc.
+- Se ejecuta desde la terminal de manera simple.
+- Es *opinionated*: sigue los estándares de **PSR-12** adaptados por Laravel.
 
 ## Instalación y Configuración
+
+### ¿Dónde se ejecutan estos comandos?
+
+Todos los comandos de Laravel Pint se deben ejecutar desde la **terminal**, ubicándose en la **carpeta raíz del proyecto EliteSport**.
+
+La carpeta raíz es donde se encuentra el archivo `composer.json`.
+
+Ejemplo:
+
+```bash
+cd ruta/del/proyecto/EliteSport
 
 ### Verificar Instalación
 
