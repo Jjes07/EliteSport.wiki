@@ -36,6 +36,8 @@ composer show laravel/pint
 
 ## Uso de Laravel Pint
 
+**Nota:** Todos los siguientes comandos deben de ejecutarse en la raiz del proyecto.
+
 ### Verificar Estilo del Código (Sin Cambios)
 
 Para revisar qué archivos no cumplen con el estilo sin hacer cambios:
