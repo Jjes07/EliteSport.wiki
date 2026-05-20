@@ -52,7 +52,7 @@ La propuesta de desarrollar una tienda deportiva en línea ofrece varios benefic
 En conclusión, este proyecto busca implementar una solución web funcional para una tienda deportiva, permitiendo integrar procesos de visualización, compra y administración en una sola plataforma, generando beneficios tanto para los clientes como para los administradores del sistema.
 
 
-## 3. Diagrama de Clases
+## 3. Diagrama de Clases (Actualizado)
 
 <!-- Versión entregable 1
 <img width="1081" height="651" alt="DiagramaClasesTienda drawio" src="https://github.com/user-attachments/assets/18fe182a-38d0-41ad-95b1-159b367c3ed0" />
@@ -60,7 +60,7 @@ En conclusión, este proyecto busca implementar una solución web funcional para
 
 <img width="1081" height="651" alt="classdiagram drawio (1)" src="https://github.com/user-attachments/assets/64b3a2ad-0f93-442a-9aae-e80cffc99840" />
 
-## 4. Diagrama de Arquitectura
+## 4. Diagrama de Arquitectura (Actualizado)
 
 <!-- Versión entregable 1
 <img width="1850" height="1000" alt="Diagramaarquitectura drawio" src="https://github.com/user-attachments/assets/7677242d-6975-459e-b77c-79494cabdb51" />
