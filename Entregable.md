@@ -62,6 +62,6 @@ En conclusión, este proyecto busca implementar una solución web funcional para
 
 ## 4. Diagrama de Arquitectura
 
-<!-- Versión entregable 2
+<!-- Versión entregable 1
 <img width="1850" height="1000" alt="Diagramaarquitectura drawio" src="https://github.com/user-attachments/assets/7677242d-6975-459e-b77c-79494cabdb51" />
 -->
