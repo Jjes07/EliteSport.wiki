@@ -70,5 +70,5 @@ En conclusión, este proyecto busca implementar una solución web funcional para
 <img width="1650" height="700" alt="Diagramaarquitectura drawio (1)" src="https://github.com/user-attachments/assets/3178861c-3640-4563-84fc-d4837d2a609a" />
 -->
 
-<img width="1900" height="900" alt="Diagramaarquitectura drawio (2)" src="https://github.com/user-attachments/assets/948696c7-e434-4bef-bd25-e845a187d115" />
+<img width="1650" height="600" alt="Diagramaarquitectura drawio (2)" src="https://github.com/user-attachments/assets/948696c7-e434-4bef-bd25-e845a187d115" />
 
