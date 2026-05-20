@@ -54,14 +54,14 @@ En conclusión, este proyecto busca implementar una solución web funcional para
 
 ## 3. Diagrama de Clases
 
+<!-- Versión entregable 1
 <img width="1081" height="651" alt="DiagramaClasesTienda drawio" src="https://github.com/user-attachments/assets/18fe182a-38d0-41ad-95b1-159b367c3ed0" />
+-->
 
+<img width="1081" height="651" alt="classdiagram drawio (1)" src="https://github.com/user-attachments/assets/64b3a2ad-0f93-442a-9aae-e80cffc99840" />
 
 ## 4. Diagrama de Arquitectura
 
-<!-- 
-<img width="1800" height="1000" alt="Diagramaarquitectura drawio" src="https://github.com/user-attachments/assets/fd7bd7ff-9a3f-4daa-96d7-1bab6ffd3065" />
--->
-
+<!-- Versión entregable 2
 <img width="1850" height="1000" alt="Diagramaarquitectura drawio" src="https://github.com/user-attachments/assets/7677242d-6975-459e-b77c-79494cabdb51" />
-
+-->
